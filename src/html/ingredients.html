@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+
+<head>
+    <title>SelfieLab</title>
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1, maximum-scale=4, user-scalable=yes, shrink-to-fit=no">
+    <meta charset="utf-8">
+
+
+    <link rel="icon" type="image/x-icon" href="./img/favicons/favicon.svg">
+    <link rel="apple-touch-icon" sizes="180x180" href="./img/favicons/apple-touch-icon.png">
+    <!-- <meta name="description" content=""> -->
+    <!-- <link rel="canonical" href="#" />
+    <link rel="shortcut icon" href="assets/images/logo-1.svg" type="image/x-icon"> -->
+    @@include('blocks/links.html')
+</head>
+
+<body>
+    @@include('blocks/header.html')
+    <main class="ingredients-page page">
+        <div class="container">
+            <ul class="breadcrumbs">
+                <li><a href="/" title="каталог">каталог</a>
+                </li>
+                <li><a href="#">линии косметики</a>
+                </li>
+                <li>MONO</li>
+            </ul>
+        </div>
+        <div class="section-feedback">
+            <div class="container">
+                <div class="section-feedback__inner">
+                    <h2 class="title-xl">
+                        Узнайте, из чего <br> создается <span class="text-b">ваша красота</span>
+                    </h2>
+                    <div class="section-feedback__text">
+                        <p class="text-b">Воспользуйтесь поиском, чтобы быстро найти интересующий вас ингредиент.</p>
+                    </div>
+                    <form class="feedback-form search" id="feedback-form" name="feedback-form" action="/" method="POST">
+                        <label class="input-item">
+                            <input type="search" class="input-item__input" name="search-ingredients"
+                                placeholder="поиск ингредиента">
+                            <button type="button" class="close js-clear-btn"></button>
+                        </label>
+                        <button type="submit" class="search-btn">
+                            <svg>
+                                <use xlink:href="#search"></use>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="section-ingredients section">
+            <div class="container">
+                <h1 class="title">ингредиенты</h1>
+                <div class="section__inner ingredients">
+                    <div class="ingredient">
+                        <div class="ingredient__icon-wrap">
+                            <img src="img/ingredients-page/ingredient-1.svg" title="" alt="" />
+                        </div>
+                        <div class="ingredient__name">
+                            ПЕПТИДНЫЙ КОМПЛЕКС PROGELINE
+                        </div>
+                    </div>
+                    <div class="ingredient">
+                        <div class="ingredient__icon-wrap">
+                            <img src="img/ingredients-page/ingredient-2.svg" title="" alt="" />
+                        </div>
+                        <div class="ingredient__name">
+                            ЛИФТИНГ-КОМПЛЕКС SPECPED 3АК
+                        </div>
+                    </div>
+                    <a href="/ingredients-detail.html" class="ingredient">
+                        <div class="ingredient__icon-wrap">
+                            <img src="img/ingredients-page/ingredient-3.svg" title="" alt="" loading="lazy" />
+                        </div>
+                        <div class="ingredient__name">
+                            УВЛАЖНЯЮЩИЙ АГЕНТ AMILIP LA50
+                        </div>
+                    </a>
+                    <a href="/ingredients-detail.html" class="ingredient">
+                        <div class="ingredient__icon-wrap">
+                            <img src="img/ingredients-page/ingredient-4.svg" title="" alt="" loading="lazy" />
+                        </div>
+                        <div class="ingredient__name">
+                            ACB BIO-WATER BAMBOO
+                        </div>
+                    </a>
+                    <a href="/ingredients-detail.html" class="ingredient">
+                        <div class="ingredient__icon-wrap">
+                            <img src="img/ingredients-page/ingredient-4.svg" title="" alt="" loading="lazy" />
+                        </div>
+                        <div class="ingredient__name">
+                            НИАЦИНАМИД
+                        </div>
+                    </a>
+                    <a href="/ingredients-detail.html" class="ingredient">
+                        <div class="ingredient__icon-wrap">
+                            <img src="img/ingredients-page/ingredient-4.svg" title="" alt="" loading="lazy" />
+                        </div>
+                        <div class="ingredient__name">
+                            ПЕПТИДНЫЙ КОМПЛЕКС PROGELINE
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-ingredients section">
+            <div class="container">
+                <p>
+                    Ничего не найдено, попробуйте изменить запрос.
+                </p>
+                <a href="/ingredients.html" class="link-with-arrow">смотреть все ингредиенты
+                    <svg>
+                        <use xlink:href="#arrow-rigth"></use>
+                    </svg>
+                </a>
+            </div>
+        </div>
+
+
+
+    </main>
+
+
+    @@include('blocks/footer.html')
+    @@include('blocks/sprites.html')
+    @@include('blocks/cookies.html')
+    @@include('blocks/links-script.html')
+
+</body>
+
+</html>

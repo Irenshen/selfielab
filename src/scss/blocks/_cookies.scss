@@ -1,0 +1,32 @@
+/* cookie */
+#gdpr-cookie-message {
+    display: block;
+    box-sizing: border-box;
+    position: fixed;
+    width: 100%;
+    left: 0;
+    bottom: 0;
+    z-index: 999;
+    display: none;
+    background: #ffffff;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    padding: 20px 0 30px;
+    border-top: 1px solid var(--light-grey);
+}
+
+#gdpr-cookie-message .text {
+    width: 100%;
+    color: var(--text-color);
+}
+
+
+.cookie-content {
+    gap: 20px;
+}
+
+@media (min-width: 600px) {
+    #gdpr-cookie-message .text {
+        width: calc(100% - 120px);
+    }
+}

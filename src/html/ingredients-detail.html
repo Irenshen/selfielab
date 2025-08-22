@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+
+<head>
+    <title>SelfieLab</title>
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1, maximum-scale=4, user-scalable=yes, shrink-to-fit=no">
+    <meta charset="utf-8">
+
+
+    <link rel="icon" type="image/x-icon" href="./img/favicons/favicon.svg">
+    <link rel="apple-touch-icon" sizes="180x180" href="./img/favicons/apple-touch-icon.png">
+    <!-- <meta name="description" content=""> -->
+    <!-- <link rel="canonical" href="#" />
+    <link rel="shortcut icon" href="assets/images/logo-1.svg" type="image/x-icon"> -->
+    @@include('blocks/links.html')
+</head>
+
+<body>
+    @@include('blocks/header.html')
+    <main class="ingredients-detail-page page page_without-pb">
+        <div class="container">
+            <ul class="breadcrumbs">
+                <li><a href="/" title="каталог">каталог</a>
+                </li>
+                <li><a href="#">линии косметики</a>
+                </li>
+                <li>MONO</li>
+            </ul>
+        </div>
+        <div class="container">
+            <h1 class="title">НИАЦИНАМИД</h1>
+        </div>
+
+        <picture class="img-full-width">
+            <source srcset="img/ingredients-page/image-full-width.png" media="(max-width: 600px)" loading="lazy">
+            <img src="img/ingredients-page/image-full-width.png" alt="" title="" loading="lazy">
+        </picture>
+
+        <section class="section-ingredient-info section">
+            <div class="container">
+                <div class="section-ingredient-info__inner">
+                    <div class="section-ingredient-info__pic-wrap">
+                        <img src="img/ingredients-page/ingredient-3.svg" title="" alt="" />
+                        <div>
+                            НИАЦИНАМИД
+                        </div>
+                    </div>
+                    <div class="section-ingredient-info__text-wrap info-block">
+                        <p> <b>Что такое ниацинамид?</b></p>
+                        <p>
+                            Ниацинамид, также известный как витамин B3 или никотинамид, представляет собой
+                            водорастворимое
+                            соединение, которое играет важную роль в метаболических процессах организма. В косметологии
+                            он
+                            ценится
+                            за свою универсальность и широкий спектр полезных свойств, благодаря которым подходит для
+                            ухода за
+                            любым
+                            типом кожи. Ниацинамид можно встретить в формулах увлажняющих кремов, сывороток, тоников и
+                            масок.
+
+                        </p>
+                        <p> <b>Чем полезен ниацинамид для кожи?</b></p>
+                        <p>
+                            Одним из ключевых преимуществ ниацинамида является его способность комплексно воздействовать
+                            на
+                            кожу,
+                            улучшая её общее состояние. Он помогает:
+                        </p>
+                        <ul>
+                            <li> Увлажнять кожу, предотвращая потерю влаги;</li>
+                            <li>
+                                Уменьшать воспаления и раздражения, что делает его отличным компонентом для
+                                чувствительной кожи;
+
+                            </li> Укреплять защитный барьер кожи, способствуя синтезу липидов;
+                            <li>
+                                Контролировать выработку себума, что особенно полезно для обладателей жирной и
+                                комбинированной
+                                кожи;
+                            </li>
+                            <li> Повышать эластичность и улучшать текстуру кожи.</li>
+                        </ul>
+                        <p> <b>Почему ниацинамид применяют в косметике?</b></p>
+                        <p>
+                            Ниацинамид широко используется в косметических средствах благодаря своему антивозрастному и
+                            осветляющему
+                            действию:
+                        </p>
+                        <ul>
+                            <li>
+                                Он стимулирует синтез коллагена, что способствует уменьшению морщин и повышению
+                                упругости кожи;
+                            </li>
+                            <li>
+                                Регулирует процессы пигментообразования, помогая бороться с гиперпигментацией и
+                                осветлять
+                                тёмные
+                                пятна;
+                            </li>
+                            <li> Выравнивает тон лица, делая кожу более свежей и сияющей;</li>
+                            <li> Обладает антиоксидантными свойствами, защищая кожу от негативного воздействия
+                                окружающей среды.
+                            </li>
+                        </ul>
+                        <p>
+                            Благодаря своим уникальным свойствам ниацинамид занимает важное место в косметологии и
+                            является
+                            одним из
+                            наиболее универсальных и эффективных компонентов для ухода за кожей.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section_colored section-with-slider">
+            @@include('blocks/products-slider.html')
+        </section>
+    </main>
+
+
+
+    @@include('blocks/footer.html')
+    @@include('blocks/sprites.html')
+    @@include('blocks/cookies.html')
+    @@include('blocks/links-script.html')
+
+</body>
+
+</html>

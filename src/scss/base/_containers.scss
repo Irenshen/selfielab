@@ -1,0 +1,56 @@
+/* Контейнеры */
+.container {
+	margin: 0 auto;
+	padding: 0 17px;
+	max-width: var(--container-width);
+	width: 100%;
+
+	@media (min-width: 900px) {
+		padding: 0 var(--container-padding);
+	}
+}
+
+.container.container-without-paddings {
+	padding: 0;
+
+	>div:first-of-type {
+		padding-left: 17px;
+		padding-right: 17px;
+
+		@media (min-width: 700px) {
+			padding-left: 0;
+			padding-right: 0;
+		}
+	}
+
+	@media (min-width: 700px) {
+		padding: 0 var(--container-padding);
+	}
+}
+
+.segments-wraps {
+	.container.container-without-paddings {
+		>div:first-of-type {
+			padding-left: 17px;
+			padding-right: 17px;
+
+			@media (min-width: 700px) {
+				padding-left: 17px;
+				padding-right: 17px;
+			}
+
+			@media (min-width: 1440px) {
+				padding-left: 0;
+				padding-right: 0;
+			}
+		}
+
+		@media (min-width: 700px) {
+			padding: 0;
+		}
+
+		@media (min-width: 1440px) {
+			padding: 0 var(--container-padding);
+		}
+	}
+}

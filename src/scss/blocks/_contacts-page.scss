@@ -1,0 +1,115 @@
+/*========================= contacts page =======================*/
+
+.contacts-mob {
+    // margin-top: 20px;
+
+    .accordion__title {
+        font-weight: 600;
+        font-size: 16px;
+        line-height: 130%;
+    }
+}
+
+.contacts {
+    display: none;
+}
+
+.contact {
+    &-branch {
+        &:not(:first-child) {
+            margin-top: 20px;
+        }
+
+        &__title {
+            font-weight: 600;
+            // font-size: 16px;
+            // line-height: 130%;
+            margin-bottom: 10px;
+        }
+
+        &__info {
+            font-weight: 400;
+            font-size: 12px;
+            line-height: 130%;
+
+            p {
+                &:not(:first-child) {
+                    margin-top: 6px;
+                }
+            }
+
+            .text-b a {
+                text-decoration: underline;
+                text-underline-offset: 2px;
+            }
+        }
+    }
+}
+
+@media (min-width: 1100px) {
+    .contacts-mob {
+        display: none;
+    }
+
+    .contacts {
+        // margin-top: 30px;
+        display: flex;
+        gap: 20px;
+
+        .title-m {
+            margin-bottom: 20px;
+        }
+
+        &__col {
+            &:first-child {
+                width: 32%;
+            }
+
+            &:last-child {
+                width: calc(100% - 32% - 20px);
+
+                .contact-branches {
+                    margin-top: 0;
+                    display: flex;
+                    flex-wrap: wrap;
+                    gap: 40px 24px;
+
+                    .contact-branch {
+                        margin-top: 0;
+                        width: calc((100% - 24px) /2);
+                    }
+                }
+
+            }
+        }
+
+        &-block {
+            padding: 30px 30px;
+            background-color: var(--page-bg-colored);
+
+
+            &:not(:first-child) {
+                margin-top: 35px;
+            }
+        }
+    }
+
+    .contact {
+        &-branch {
+            &:not(:first-child) {
+                margin-top: 20px;
+            }
+
+            &__title {
+                font-weight: 600;
+                margin-bottom: 10px;
+            }
+
+            &__info {
+                font-size: 14px;
+                line-height: 140%;
+            }
+        }
+    }
+
+}

@@ -1,0 +1,121 @@
+/*========================= stores page =======================*/
+
+.stores-block-mob {
+    .accordion__title-inner {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-weight: 600;
+        font-size: 16px;
+        line-height: 130%;
+
+
+        img {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+    }
+}
+
+.stores-block {
+    display: none;
+}
+
+.stores-wrap {
+    .stores-title {
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+
+    &:not(:first-child) {
+        margin-top: 30px;
+    }
+}
+
+
+.stores {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 20px;
+}
+
+.store {
+    width: 70px;
+    height: 70px;
+    border-radius: 6px;
+    background-color: #ffffff;
+
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+}
+
+@media (min-width: 900px) {
+
+    .stores-block-mob {
+        display: none;
+    }
+
+    .stores-block {
+        display: block;
+
+        .tabs-content-wrap {
+            margin-top: 40px;
+        }
+
+        .tabs-wrap {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px 30px
+        }
+
+        .tab {
+            font-weight: 600;
+            font-size: 20px;
+            line-height: 130%;
+            padding: 10px 12px;
+            border: 1px solid transparent;
+            border-radius: 220px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+
+            img {
+                width: 24px;
+                height: 24px;
+                border-radius: 50%;
+            }
+
+            &.active {
+                background-color: #ffffff;
+                border: 1px solid #B5B7BD
+            }
+        }
+    }
+
+    .stores-wrap {
+        .stores-title {
+            margin-top: 0;
+            margin-bottom: 20px;
+        }
+
+        &:not(:first-child) {
+            margin-top: 40px;
+        }
+    }
+
+
+    .stores {
+        gap: 20px;
+    }
+
+    .store {
+        width: 98px;
+        height: 98px;
+        border-radius: 8px;
+    }
+}

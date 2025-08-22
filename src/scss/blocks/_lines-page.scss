@@ -1,0 +1,146 @@
+/*========================= lines page =======================*/
+
+/*lines-page*/
+.lines {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.line {
+    display: flex;
+    align-items: center;
+    padding-left: 120px;
+    position: relative;
+
+    // &:not(:first-child) {
+    //     margin-top: 10px;
+    // }
+
+    &--reverse {
+        transform: scaleX(-1);
+
+        .line__text-wrap {
+            transform: scaleX(-1);
+        }
+
+        img {
+            transform: scaleX(-1);
+        }
+    }
+
+    &__col {
+        &:first-child {
+            width: 160px;
+            height: 160px;
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            left: 0;
+            border: 4px solid #FFFFFF;
+            border-radius: 6px;
+
+            img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+            }
+        }
+
+        &:last-child {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            background-color: #FAFAFA;
+            border-radius: 6px;
+            width: 100%;
+            padding: 28px 14px 28px 54px;
+            min-height: 210px;
+        }
+    }
+
+    &__title {
+        font-weight: 600;
+        font-size: 14px;
+        line-height: 130%;
+    }
+
+    &__text {
+        margin-top: 10px;
+        font-weight: 400;
+        font-size: 12px;
+        line-height: 130%;
+    }
+
+    svg {
+        margin-top: 10px;
+        width: 20px;
+        height: 20px;
+        stroke: var(--text-color);
+    }
+
+    &:hover {
+        svg {
+            animation: moveArrow .8s;
+        }
+    }
+}
+
+
+
+@media (min-width: 600px) {
+    .lines {
+        gap: 20px 22px;
+    }
+
+    .line {
+        width: calc((100% - 22px) / 2);
+        padding-left: 0;
+        padding-top: 103px;
+
+        // &:not(:first-child) {
+        //     margin-top: 10px;
+        // }
+
+        &__title {
+            font-weight: 600;
+            font-size: 24px;
+            line-height: 120%;
+        }
+
+        &__text {
+            font-weight: 400;
+            font-size: 16px;
+            line-height: 140%;
+            min-height: 68px;
+        }
+
+
+        &__col {
+            &:first-child {
+                width: 206px;
+                height: 206px;
+                top: 0;
+                transform: translateX(-50%);
+                left: 50%;
+                border-radius: 8px;
+
+            }
+
+            &:last-child {
+                background-color: #FAFAFA;
+                border-radius: 8px;
+                width: 100%;
+                padding: 140px 30px 20px;
+                // min-height: 315px;
+                min-height: 115px;
+            }
+        }
+    }
+}
+
+@media (min-width: 800px) {
+    .line {
+        width: calc((100% - 44px) / 3);
+    }
+}

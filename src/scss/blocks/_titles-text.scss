@@ -1,0 +1,226 @@
+// .title-1 {
+// 	font-size: 38px;
+// 	font-weight: 700;
+// 	font-family: var(--font-titles);
+// }
+
+/*titles and text*/
+
+.title-xl {
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 120%;
+
+    @include adaptive-font-size(24, 50, 1280);
+
+    @media (min-width: 900px) {
+        line-height: 130%;
+    }
+
+    @media (min-width: 1280px) {
+        font-size: 50px;
+    }
+
+    span {
+        font-weight: 700;
+    }
+}
+
+.title {
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 120%;
+
+    @include adaptive-font-size(24, 35, 1280);
+
+    @media (min-width: 900px) {
+        line-height: 130%;
+    }
+
+    @media (min-width: 1280px) {
+        font-size: 35px;
+    }
+}
+
+
+.title-m {
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 130%;
+
+    @include adaptive-font-size(16, 24, 1280);
+
+    @media (min-width: 900px) {
+        line-height: 120%;
+    }
+
+    @media (min-width: 1280px) {
+        font-size: 24px;
+    }
+}
+
+.title-with-btns-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+// .subtitle {
+//     font-size: 18px;
+//     font-weight: 300;
+//     line-height: 22px;
+//     text-align: center;
+// }
+
+.text-s {
+    font-size: 14px;
+    line-height: 130%;
+}
+
+.text-b {
+    font-weight: 600;
+}
+
+b,
+strong {
+    font-weight: 600;
+}
+
+/*link-with-arrow*/
+.link-with-arrow {
+    cursor: pointer;
+    width: fit-content;
+    margin-top: 30px;
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 130%;
+    letter-spacing: 5%;
+    vertical-align: middle;
+    text-transform: uppercase;
+    @include adaptive-font-size(12, 16, 1280);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+
+    svg {
+        width: 20px;
+        height: 16px;
+        stroke: #242730;
+    }
+
+    &:hover {
+        svg {
+            animation: moveArrow .8s;
+        }
+    }
+
+    @media (min-width: 900px) {
+        line-height: 125%;
+
+        svg {
+            width: 26px;
+            height: 26px;
+        }
+    }
+
+    @media (min-width: 1280px) {
+        font-size: 16px;
+        line-height: 130%;
+    }
+}
+
+.title-with-btns-wrap {
+    .swiper-buttons-wrap {
+        display: none;
+    }
+}
+
+@media (min-width: 600px) {
+    .title-with-btns-wrap {
+        .swiper-buttons-wrap {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+        }
+
+        .swiper-button {
+            position: static;
+            margin: 0;
+            background: transparent;
+            width: 26px;
+            height: 26px;
+        }
+    }
+}
+
+
+/*.info-block*/
+.info-block {
+    div {
+        &:not(:first-child) {
+            margin-top: 20px;
+        }
+    }
+
+    p {
+        &:not(:first-child) {
+            margin-top: 10px;
+        }
+    }
+
+    ol,
+    ul {
+        &:not(:first-child) {
+            margin-top: 10px;
+        }
+    }
+
+    ul {
+        li {
+            padding-left: 25px;
+            position: relative;
+
+            &::before {
+                position: absolute;
+                content: "";
+                display: block;
+                top: 9px;
+                left: 9px;
+                width: 3px;
+                height: 3px;
+                border-radius: 50%;
+                background-color: #222222
+            }
+
+            &:not(:first-child) {
+                margin-top: 5px
+            }
+        }
+    }
+
+}
+
+/*dot-list*/
+
+.dot-list {
+    li {
+        padding-left: 25px;
+        position: relative;
+
+        &::before {
+            position: absolute;
+            content: "";
+            display: block;
+            top: 9px;
+            left: 9px;
+            width: 3px;
+            height: 3px;
+            border-radius: 50%;
+            background-color: #222222
+        }
+
+        &:not(:first-child) {
+            margin-top: 5px
+        }
+    }
+}

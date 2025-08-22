@@ -1,0 +1,35 @@
+.d-flex {
+    display: flex;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+}
+
+.al-center {
+    align-items: center;
+}
+
+.jc-sb {
+    justify-content: space-between;
+}
+
+.jc-center {
+    justify-content: center;
+}
+
+.jc-end {
+    justify-content: flex-end;
+}
+
+.w-100 {
+    width: 100% !important;
+}
+
+img {
+    display: block;
+}
+
+// .visible-xs,
+// .visible-s,
+// .visible-m {
+//     display: none !important;
+// }
